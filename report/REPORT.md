@@ -69,7 +69,7 @@ I implemented and compiled the functions in `src/functions.c`. I tested the func
 
 The source file compiled successfully using the strict GCC flags.
 
-### File-formatting correction
+### File-formatting Correction
 
 During Git verification, `git diff --check` reported trailing-whitespace warnings caused by Windows CRLF line endings. I corrected the affected files using:
 
@@ -103,7 +103,7 @@ This laboratory improved my understanding of C programming and strengthened my a
 
 I gained practical experience working with data types, arithmetic expressions, conditional statements, switch statements, loops and functions. Testing different inputs also helped me understand the importance of input validation and boundary testing.
 
-Another important learning experience was using Git and GitHub to organise and manage my work. I created four meaningful commits to separate the student details and tracing answers, Week 5–6 exercises, and Week 7–9 exercises.
+Another important learning experience was using Git and GitHub to organise and manage my work. I created four meaningful commits to organise the student details and tracing answers, Week 5–6 exercises, Week 7–9 exercises, and the laboratory report.
 
 The most challenging part was ensuring that the programs handled different input values correctly and that the source files passed strict compilation checks.
 
