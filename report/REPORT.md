@@ -10,7 +10,7 @@
 **Institution:** Jomo Kenyatta University of Agriculture and Technology (JKUAT)
 
 **Fork URL:** https://github.com/254-kibet/kioto-ics2175-lab03  
-**Pull Request URL:** To be added after creating the pull request.
+**Pull Request URL:** https://github.com/Kiotolabs/kioto-ics2175-lab03/pull/20
 
 ## 1. Objective
 
@@ -103,7 +103,7 @@ This laboratory improved my understanding of C programming and strengthened my a
 
 I gained practical experience working with data types, arithmetic expressions, conditional statements, switch statements, loops and functions. Testing different inputs also helped me understand the importance of input validation and boundary testing.
 
-Another important learning experience was using Git and GitHub to organise and manage my work. I created three meaningful commits to separate the student details and tracing answers, Week 5–6 exercises, and Week 7–9 exercises.
+Another important learning experience was using Git and GitHub to organise and manage my work. I created four meaningful commits to separate the student details and tracing answers, Week 5–6 exercises, and Week 7–9 exercises.
 
 The most challenging part was ensuring that the programs handled different input values correctly and that the source files passed strict compilation checks.
 
